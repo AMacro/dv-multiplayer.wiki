@@ -1,6 +1,13 @@
 Welcome to the dv-multiplayer wiki!
 
-* Installation Instructions
-* Compatible mods
-    * Remote Dispatcher (all versions)
-    * Booklet Organiser (Multiplayer 0.1.8.4+)
+# Installation Instructions
+
+# Compatible mods
+Unless otherwise listed here, mods should be assumed to be incompatible and are likely to cause issues.
+
+* Remote Dispatcher
+    * Multiplayer version: 0.1.0.0+
+    * Required by: Host Only (no effect if clients do/do not have this mod)
+* Booklet Organiser
+    * Multiplayer version: 0.1.8.4+
+    * Required by: Host Only (no effect if clients do/do not have this mod)
