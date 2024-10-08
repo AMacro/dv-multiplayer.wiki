@@ -3,7 +3,10 @@ Welcome to the dv-multiplayer wiki!
 # Installation Instructions
 TODO: write instructions
 
-# Compatible mods
+# Hosting
+TODO: write instructions
+
+# Mod Compatibility
 Unless otherwise listed here, mods should be assumed to be incompatible and are likely to cause issues.
 
 All mods are optional
