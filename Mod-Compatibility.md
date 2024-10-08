@@ -1,6 +1,6 @@
 # Mod Compatibility with Multiplayer Mod
 
-The Multiplayer mod is generally not compatible with other mods. Unless specifically listed here, you should assume that other mods are incompatible and may cause issues when used alongside the Multiplayer mod.
+Multiplayer mod is generally not compatible with other mods. Unless specifically listed here, you should assume that other mods are incompatible and may cause issues when used alongside the Multiplayer mod.
 
 ## Compatibility Categories
 
