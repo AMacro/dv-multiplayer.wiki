@@ -1,9 +1,5 @@
 Welcome to the dv-multiplayer wiki!
 
-# Installation Instructions
-TODO: write instructions
+This page is a work in progress.
 
-# Hosting
-TODO: write instructions
-
-# Mod Compatibility
+For detailed information on installing and using this mod, please see the pages on the right.
