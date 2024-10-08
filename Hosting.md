@@ -49,13 +49,13 @@ For visual help, search YouTube for "[Your Router Brand] port forwarding guide".
 ## Finding Your IP Address
 
 ### IPv4 Address
-1. Visit [whatismyipaddress.com](https://whatismyipaddress.com/){:target="_blank"}
+1. Visit [whatismyipaddress.com](https://whatismyipaddress.com/)
 2. Look for the IPv4 address
 
 ### IPv6 Address
 To check if IPv6 is available and find your IPv6 address:
 
-1. Visit [test-ipv6.com](https://test-ipv6.com/){:target="_blank"} to check if IPv6 is available with your ISP.
+1. Visit [test-ipv6.com](https://test-ipv6.com/) to check if IPv6 is available with your ISP.
 
 2. If IPv6 is available, find your IPv6 address:
 
@@ -100,13 +100,13 @@ If players can't join:
 If you've tried everything and still can't host, you might be behind CGNAT (Carrier-Grade NAT). In this case, try these alternatives:
 
 1. VPN Services - these will allow you to create private networks with friends:
-   - [Hamachi](https://www.vpn.net/){:target="_blank"}
-   - [ZeroTier](https://www.zerotier.com/){:target="_blank"}
+   - [Hamachi](https://www.vpn.net/)
+   - [ZeroTier](https://www.zerotier.com/)
 
 2. Tunneling Services - these will allow you to host a public game:
-   - [ngrok](https://ngrok.com/){:target="_blank"} (Free tier available)
-   - [playit.gg](https://playit.gg/){:target="_blank"} (Free)
-   - [Tailscale](https://tailscale.com/){:target="_blank"} (Free tier available)
+   - [ngrok](https://ngrok.com/) (Free tier available)
+   - [playit.gg](https://playit.gg/) (Free)
+   - [Tailscale](https://tailscale.com/) (Free tier available)
 
 These services create a virtual network or tunnel, allowing you to play with friends even if direct connections are blocked.
 
@@ -121,6 +121,6 @@ Stay tuned for updates!
 ## Need More Help?
 
 If you're stuck, don't hesitate to ask for help in our Discord server:
-[Multiplayer Mod Discord Channel](https://discord.com/channels/332511223536943105/1234574186161377363){:target="_blank"}
+[Multiplayer Mod Discord Channel](https://discord.com/channels/332511223536943105/1234574186161377363)
 
 Remember, everyone was new to this once, so don't be afraid to ask questions!
