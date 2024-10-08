@@ -1,1 +1,10 @@
-TODO
+Unless otherwise listed here, mods should be assumed to be incompatible and are likely to cause issues.
+
+All mods are optional
+
+* Remote Dispatcher
+    * Multiplayer version: 0.1.0.0+
+    * Required by: Host Only (no effect if clients do/do not have this mod)
+* Booklet Organiser
+    * Multiplayer version: 0.1.8.4+
+    * Required by: Host Only (no effect if clients do/do not have this mod)
