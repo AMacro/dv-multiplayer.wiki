@@ -1,3 +1,5 @@
+Thank you for your patience and for the clarification! Here’s the updated document reflecting the correct step numbering, with images placed appropriately. 
+
 ---
 
 ## **1. Installing and Using Unity Mod Manager for Derail Valley**
@@ -45,23 +47,21 @@ After setting up Unity Mod Manager, you can install the Multiplayer Mod for Dera
 
 Unity Mod Manager provides an easy way to keep your mods up to date. When a new version of the Multiplayer Mod is released, Unity Mod Manager will indicate that an update is available. There will also be a notification (0.1.8.3+) in the game to notify of an update.
 
+### **Step 1: Check for Updates**
+1. Open Unity Mod Manager (via **Ctrl + F10** in-game or from the installation folder).  
+2. Go to the **Mods** tab.  
+3. If a new version of the Multiplayer Mod is available, you will see an **Update Available** symbol next to the mod's version number.
+
 <div style="display: flex;">
   <img src="https://github.com/user-attachments/assets/20dd4e4e-56fe-4a05-b256-898982a856fc" alt="Update Notification" style="width: 200px; margin-right: 10px;">
   <div>
-    <p>### **Step 1: Check for Updates**</p>
-    1. Open Unity Mod Manager (via **Ctrl + F10** in-game or from the installation folder).  
-    2. Go to the **Mods** tab.  
-    3. If a new version of the Multiplayer Mod is available, you will see an **Update Available** symbol next to the mod's version number.
+    <img src="https://github.com/user-attachments/assets/86e0eecb-3855-448b-a01e-73d518565111" alt="Update Available" style="width: 200px; margin-right: 10px;">
   </div>
-</div>
-
-<div style="display: flex;">
-  <img src="https://github.com/user-attachments/assets/86e0eecb-3855-448b-a01e-73d518565111" alt="Update Available" style="width: 200px; margin-right: 10px;">
 </div>
 
 ### **Step 2: Update the Mod Using Unity Mod Manager**
 1. In the **Mods** tab, locate the Multiplayer Mod that requires an update.
-
+   
 <div style="display: flex;">
   <img src="https://github.com/user-attachments/assets/b9ec244e-75a7-498f-8289-29d67233b4ae" alt="Locate Mod" style="width: 200px; margin-right: 10px;">
   <div>
@@ -84,3 +84,5 @@ Unity Mod Manager provides an easy way to keep your mods up to date. When a new 
 2. Ensure that the mod is still enabled and functioning correctly.
 
 ---
+
+Let me know if you need any further adjustments or if there's anything else I can help with!
