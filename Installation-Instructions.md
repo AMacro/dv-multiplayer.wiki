@@ -41,8 +41,8 @@ After setting up Unity Mod Manager, you can install the Multiplayer Mod for Dera
 2. Download the latest version of the Multiplayer Mod (ZIP file).
 
 ### **Step 2: Install the Multiplayer Mod Using Unity Mod Manager**
-1. Open Unity Mod Manager (via **Ctrl + F10** in-game or directly from the installation folder).
-2. In Unity Mod Manager, locate the **Install Mod** button (usually at the top or near the options).
+1. Open Unity Mod Manager installer.
+2. In Unity Mod Manager, locate the **Install Mod** button in the Mods tab.
 3. Drag and drop the **ZIP file** you downloaded into the Unity Mod Manager window, or select it using the browse button.
 4. Unity Mod Manager will automatically install the Multiplayer Mod.
 
