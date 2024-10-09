@@ -4,9 +4,7 @@ This page is a work in progress.
 
 For detailed information on installing and using this mod, please see the pages in the sidebar.
 
-<!-- This is hidden text -->
-
-Here's a suggested home page for the wiki on your **Derail Valley Multiplayer Mod** project. This structure includes an overview, features, installation instructions, and links to other relevant sections. Feel free to adjust any details or add more content as needed!
+<!-- 
 
 ---
 
@@ -59,4 +57,4 @@ For any inquiries or support requests, please open an issue on our [GitHub repos
 
 ---
 
-Feel free to customize the content to fit your project's voice and any additional information you'd like to include. If you have specific links or sections in mind, just let me know, and I can adjust the content accordingly!
+Feel free to customize the content to fit your project's voice and any additional information you'd like to include. If you have specific links or sections in mind, just let me know, and I can adjust the content accordingly! -->
