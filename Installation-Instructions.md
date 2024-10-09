@@ -12,13 +12,20 @@ Unity Mod Manager is essential for managing mods in Derail Valley, including the
 ### **Step 2: Set Up Unity Mod Manager**
 1. Open the **UnityModManager.exe** file from the folder where you extracted it.
 2. In Unity Mod Manager:
-    - Select **Derail Valley** from the game dropdown list.
-![image](https://github.com/user-attachments/assets/e88c178e-4273-40e7-8ec1-7bbbab232e3c)
-    - Set the **Game Folder** path to your Derail Valley installation directory (where the game’s executable is located).
-![image](https://github.com/user-attachments/assets/f32cbb1a-e1a4-45b4-91de-f56ee4944592)
+    - Select **Derail Valley** from the game dropdown list.  
+<div style="display: flex;">
+<img src="https://github.com/user-attachments/assets/e88c178e-4273-40e7-8ec1-7bbbab232e3c" alt="Game Dropdown" style="width: 200px; margin-right: 10px; float: left;">
+<div>
 
-3. Click **Install**. This will install Unity Mod Manager into Derail Valley.
-![image](https://github.com/user-attachments/assets/09af3cab-ef23-467f-a305-d479f8acd85a)
+    - Set the **Game Folder** path to your Derail Valley installation directory (where the game’s executable is located).  
+      <div style="display: flex;">
+      <img src="https://github.com/user-attachments/assets/f32cbb1a-e1a4-45b4-91de-f56ee4944592" alt="Game Folder Path" style="width: 200px; margin-right: 10px; float: left;">
+      <div>
+      
+    - Click **Install**. This will install Unity Mod Manager into Derail Valley.  
+    <div style="display: flex;">
+    <img src="https://github.com/user-attachments/assets/09af3cab-ef23-467f-a305-d479f8acd85a" alt="Install Unity Mod Manager" style="width: 200px; margin-right: 10px; float: left;">
+    <div>
 
 
 ### **Step 3: Launching Unity Mod Manager**
@@ -45,6 +52,7 @@ After setting up Unity Mod Manager, you can install the Multiplayer Mod for Dera
 2. Ensure that the mod is enabled and ready for use.
 
 ---
+
 ## **3. Updating the Multiplayer Mod**
 
 Unity Mod Manager provides an easy way to keep your mods up to date. When a new version of the Multiplayer Mod is released, Unity Mod Manager will indicate that an update is available.
@@ -52,7 +60,7 @@ Unity Mod Manager provides an easy way to keep your mods up to date. When a new 
 There will also be a notification (0.1.8.3+) in the game to notify of an update.
 
 <img src="https://github.com/user-attachments/assets/20dd4e4e-56fe-4a05-b256-898982a856fc" alt="Update Notification" style="width: 200px; margin-right: 10px;">
-  <div>
+<div>
 
 ### **Step 1: Check for Updates**
 1. Open Unity Mod Manager (via **Ctrl + F10** in-game or from the installation folder).  
@@ -87,4 +95,4 @@ There will also be a notification (0.1.8.3+) in the game to notify of an update.
 1. Once the update is complete, check the **Mods** tab again to verify that the version number has been updated.
 2. Ensure that the mod is still enabled and functioning correctly.
 
----
+--- 
