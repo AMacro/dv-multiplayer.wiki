@@ -32,6 +32,8 @@ To help you create a wiki for the Multiplayer Mod installation and usage on GitH
 6. **Using Unity Mod Manager in Game**:
    - Launch Derail Valley.
    - Press `CTRL + F10` to bring up the Unity Mod Manager menu in-game to manage installed mods.
+---
+
 ## 2. How to Install the Multiplayer Mod using Unity Mod Manager
 
 ### Step-by-Step Guide:
@@ -41,15 +43,18 @@ To help you create a wiki for the Multiplayer Mod installation and usage on GitH
    - Download the latest `.zip` file of the mod.
 
 2. **Install Unity Mod Manager**:
-   - If you haven't installed Unity Mod Manager, follow the instructions [here](#how-to-install-and-use-unity-mod-manager-for-derail-valley) to install it.
+   - If you haven't installed Unity Mod Manager yet, follow the instructions in the [How to Install and Use Unity Mod Manager](#how-to-install-and-use-unity-mod-manager-for-derail-valley) section below to set it up.
 
-3. **Install the Multiplayer Mod**:
+3. **Select Derail Valley in Unity Mod Manager**:
    - Open Unity Mod Manager.
-   - Click the "Install" tab.
-   - Drag and drop the downloaded `.zip` file into the Unity Mod Manager window.
-   - Unity Mod Manager will automatically install the mod for you.
+   - In the **Install** tab, choose **Derail Valley** from the list of games.
+   - Set the directory of your Derail Valley game installation (e.g., `C:\Program Files (x86)\Steam\steamapps\common\Derail Valley`).
 
-4. **Verify Installation**:
+4. **Install the Multiplayer Mod**:
+   - After selecting the game, switch to the **Mods** tab.
+   - Drag and drop the downloaded `.zip` file into the Unity Mod Manager window or click "Install Mod" and manually select the `.zip` file from your folder.
+
+5. **Verify Installation**:
    - Once the mod is installed, it will appear in the "Installed" section of Unity Mod Manager.
    - Ensure that the "Enabled" checkbox is selected to activate the mod.
 
