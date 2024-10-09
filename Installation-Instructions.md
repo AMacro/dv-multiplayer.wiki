@@ -64,10 +64,11 @@ To help you create a wiki for the Multiplayer Mod installation and usage on GitH
 
 2. **Check for Updates**:
    - In Unity Mod Manager, navigate to the "Mods" tab.
-   - If there is an update available for the Multiplayer Mod, you will see an "Update" button next to the mod name.
+   - If there is an update available for the Multiplayer Mod, you will see an "Download" button next to the folder name.
 
 3. **Download the Latest Version**:
-   - Click the "Update" button.
+   - Click the "Download" button.
+![image](https://github.com/user-attachments/assets/b7d71aea-1e2d-432d-9b34-ef4adbe66c78)
    - Unity Mod Manager will automatically download and install the latest version of the Multiplayer Mod.
 
 4. **Verify the Update**:
