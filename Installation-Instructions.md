@@ -42,7 +42,8 @@ After setting up Unity Mod Manager, you can install the Multiplayer Mod for Dera
 ---
 ## **3. Updating the Multiplayer Mod**
 
-Unity Mod Manager provides an easy way to keep your mods up to date. When a new version of the Multiplayer Mod is released, Unity Mod Manager will indicate that an update is available. 
+Unity Mod Manager provides an easy way to keep your mods up to date. When a new version of the Multiplayer Mod is released, Unity Mod Manager will indicate that an update is available.
+
 There will also be a notification (0.1.8.3+) in the game to notify of an update.
 
 <img src="https://github.com/user-attachments/assets/20dd4e4e-56fe-4a05-b256-898982a856fc" alt="Update Notification" style="width: 200px; margin-right: 10px;">
