@@ -83,7 +83,7 @@ There will also be a notification (0.1.8.3+) in the game to notify of an update.
     <img src="https://github.com/user-attachments/assets/98123d6e-c2e3-495a-bc35-286b99373b52" alt="Right-click Mod" style="width: 200px; margin-right: 10px;">
 </div>
 
-3. Select **Update to Latest Version** from the context menu.  
+3. Select **Update to (Latest Version)** from the context menu.  
   </div>
   <img src="https://github.com/user-attachments/assets/6bca3ff6-9e47-4c21-8ab4-5e8a96f93a52" alt="Update to Latest Version" style="width: 200px; margin-right: 10px;">
 </div>
