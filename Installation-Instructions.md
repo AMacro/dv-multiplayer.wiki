@@ -13,8 +13,13 @@ Unity Mod Manager is essential for managing mods in Derail Valley, including the
 1. Open the **UnityModManager.exe** file from the folder where you extracted it.
 2. In Unity Mod Manager:
     - Select **Derail Valley** from the game dropdown list.
+![image](https://github.com/user-attachments/assets/e88c178e-4273-40e7-8ec1-7bbbab232e3c)
     - Set the **Game Folder** path to your Derail Valley installation directory (where the game’s executable is located).
+![image](https://github.com/user-attachments/assets/f32cbb1a-e1a4-45b4-91de-f56ee4944592)
+
 3. Click **Install**. This will install Unity Mod Manager into Derail Valley.
+![image](https://github.com/user-attachments/assets/09af3cab-ef23-467f-a305-d479f8acd85a)
+
 
 ### **Step 3: Launching Unity Mod Manager**
 - Once installed, you can open Unity Mod Manager during the game by pressing **Ctrl + F10** to manage your installed mods.
