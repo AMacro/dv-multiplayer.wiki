@@ -1,5 +1,3 @@
-Thank you for your patience and for the clarification! Here’s the updated document reflecting the correct step numbering, with images placed appropriately. 
-
 ---
 
 ## **1. Installing and Using Unity Mod Manager for Derail Valley**
