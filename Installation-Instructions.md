@@ -1,3 +1,5 @@
+---
+
 ## **1. Installing and Using Unity Mod Manager for Derail Valley**
 
 Unity Mod Manager is essential for managing mods in Derail Valley, including the Multiplayer Mod. Below are the steps to install and set up Unity Mod Manager.
@@ -42,22 +44,39 @@ After setting up Unity Mod Manager, you can install the Multiplayer Mod for Dera
 ## **3. Updating the Multiplayer Mod**
 
 Unity Mod Manager provides an easy way to keep your mods up to date. When a new version of the Multiplayer Mod is released, Unity Mod Manager will indicate that an update is available. There will also be a notification (0.1.8.3+) in the game to notify of an update.
-![image](https://github.com/user-attachments/assets/20dd4e4e-56fe-4a05-b256-898982a856fc)
 
-### **Step 1: Check for Updates**
-1. Open Unity Mod Manager (via **Ctrl + F10** in-game or from the installation folder).
-2. Go to the **Mods** tab. 
-3. If a new version of the Multiplayer Mod is available, you will see an **Update Available** symbol next to the mod's version number.
-![image](https://github.com/user-attachments/assets/86e0eecb-3855-448b-a01e-73d518565111)
+<div style="display: flex;">
+  <img src="https://github.com/user-attachments/assets/20dd4e4e-56fe-4a05-b256-898982a856fc" alt="Update Notification" style="width: 200px; margin-right: 10px;">
+  <div>
+    <p>### **Step 1: Check for Updates**</p>
+    1. Open Unity Mod Manager (via **Ctrl + F10** in-game or from the installation folder).  
+    2. Go to the **Mods** tab.  
+    3. If a new version of the Multiplayer Mod is available, you will see an **Update Available** symbol next to the mod's version number.
+  </div>
+</div>
 
+<div style="display: flex;">
+  <img src="https://github.com/user-attachments/assets/86e0eecb-3855-448b-a01e-73d518565111" alt="Update Available" style="width: 200px; margin-right: 10px;">
+</div>
 
 ### **Step 2: Update the Mod Using Unity Mod Manager**
 1. In the **Mods** tab, locate the Multiplayer Mod that requires an update.
-![image](https://github.com/user-attachments/assets/b9ec244e-75a7-498f-8289-29d67233b4ae)
-2. Right-click on the Multiplayer Mod in the list.
-![image](https://github.com/user-attachments/assets/98123d6e-c2e3-495a-bc35-286b99373b52)
-3. Select **Update to Latest Version** from the context menu.
-![image](https://github.com/user-attachments/assets/6bca3ff6-9e47-4c21-8ab4-5e8a96f93a52)
+
+<div style="display: flex;">
+  <img src="https://github.com/user-attachments/assets/b9ec244e-75a7-498f-8289-29d67233b4ae" alt="Locate Mod" style="width: 200px; margin-right: 10px;">
+  <div>
+    2. Right-click on the Multiplayer Mod in the list.  
+    <img src="https://github.com/user-attachments/assets/98123d6e-c2e3-495a-bc35-286b99373b52" alt="Right-click Mod" style="width: 200px; margin-right: 10px;">
+  </div>
+</div>
+
+<div style="display: flex;">
+  <div>
+    3. Select **Update to Latest Version** from the context menu.  
+  </div>
+  <img src="https://github.com/user-attachments/assets/6bca3ff6-9e47-4c21-8ab4-5e8a96f93a52" alt="Update to Latest Version" style="width: 200px; margin-right: 10px;">
+</div>
+
 4. Unity Mod Manager will download and install the latest version of the mod.
 
 ### **Step 3: Verify the Update**
@@ -65,6 +84,3 @@ Unity Mod Manager provides an easy way to keep your mods up to date. When a new 
 2. Ensure that the mod is still enabled and functioning correctly.
 
 ---
-
-
-
