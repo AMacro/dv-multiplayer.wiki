@@ -12,21 +12,20 @@ Unity Mod Manager is essential for managing mods in Derail Valley, including the
 ### **Step 2: Set Up Unity Mod Manager**
 1. Open the **UnityModManager.exe** file from the folder where you extracted it.
 2. In Unity Mod Manager:
-    - Select **Derail Valley** from the game dropdown list. 
-    <div style="display: flex;">
-    <img src="https://github.com/user-attachments/assets/e88c178e-4273-40e7-8ec1-7bbbab232e3c" alt="Game Dropdown" style="width: 200px; margin-right: 10px; float: left;">
-    <div>
+   - Select **Derail Valley** from the game dropdown list.  
+   <div style="display: flex;">
+       <img src="https://github.com/user-attachments/assets/e88c178e-4273-40e7-8ec1-7bbbab232e3c" alt="Game Dropdown" style="width: 200px; margin-right: 10px; float: left;">
+   </div>
 
-    - Set the **Game Folder** path to your Derail Valley installation directory (where the game’s executable is located).  
-      <div style="display: flex;">
-      <img src="https://github.com/user-attachments/assets/f32cbb1a-e1a4-45b4-91de-f56ee4944592" alt="Game Folder Path" style="width: 200px; margin-right: 10px; float: left;">
-      <div>
-      
-    - Click **Install**. This will install Unity Mod Manager into Derail Valley.  
-    <div style="display: flex;">
-    <img src="https://github.com/user-attachments/assets/09af3cab-ef23-467f-a305-d479f8acd85a" alt="Install Unity Mod Manager" style="width: 200px; margin-right: 10px; float: left;">
-    <div>
-
+   - Set the **Game Folder** path to your Derail Valley installation directory (where the game’s executable is located).  
+   <div style="display: flex;">
+       <img src="https://github.com/user-attachments/assets/f32cbb1a-e1a4-45b4-91de-f56ee4944592" alt="Game Folder Path" style="width: 200px; margin-right: 10px; float: left;">
+   </div>
+   
+   - Click **Install**. This will install Unity Mod Manager into Derail Valley.  
+   <div style="display: flex;">
+       <img src="https://github.com/user-attachments/assets/09af3cab-ef23-467f-a305-d479f8acd85a" alt="Install Unity Mod Manager" style="width: 200px; margin-right: 10px; float: left;">
+   </div>
 
 ### **Step 3: Launching Unity Mod Manager**
 - Once installed, you can open Unity Mod Manager during the game by pressing **Ctrl + F10** to manage your installed mods.
