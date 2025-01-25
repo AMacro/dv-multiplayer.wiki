@@ -2,25 +2,53 @@
 
 This guide will help you set up and host a game using the Multiplayer mod. We'll walk you through each step, so don't worry if you're not tech-savvy!
 
-## What You Need
-
-- A computer to host the game
-- The game with the Multiplayer mod installed
-- Access to your router settings (we'll explain this!)
+Note: Dedicated servers are not supported, we hope to add this in the future.
 
 ## Network Configuration
 
-### Port Information
-
-- Default port: 7777
-- Acceptable port range: 1024 to 49151
-- Protocol: UDP only
-- IP versions: Compatible with both IPv4 and IPv6
+As of release 0.2.0.0 Multiplayer Mod uses Steam's networking API, so port forwarding is not required and the mod should work "out of the box". If you experience issues with high ping you may want to try a direct connection, which will require [port forwarding](#port-forwarding).
 
 ## Setting Up Your Game
 
-1. Make sure you have the game installed with the Multiplayer mod.
-2. That's it! The Multiplayer mod is automatically loaded when you start the game.
+1. Make sure you have the game installed as well as Unity Mod Manager and Multiplayer Mod version 0.2.0.0 or above.
+2. If you require port forwarding, see the [port forwarding](#port-forwarding) section to set it up.
+3. Start Derail Valley.
+4. The player hosting should select a session, or create a new game and press `Host Game`.
+5. Enter a name for your server.
+6. Enter a password (if you want to control who can join).
+7. Select `Public Game` if you want the game visible to other players.
+8. Enter optional description for your server.
+9. Choose the maximum number of players (2-10).
+10. If you require port forwarding, enter the port you are using, otherwise you can leave the port at the default '7777'.
+11. Press `Start` and wait for the game to load.
+
+## Joining a Multiplayer Game
+
+There are several ways to join a multiplayer game:
+1. From the Server Browser (using Steam Networking).
+    1. Click `Join Game` on the main menu.
+    2. Choose a game that's either not password protected or that you know the password for.
+    3. Click `Join Game`.
+2. From the Server Browser (using direct connection).
+    1. Click `Join Game` on the main menu.
+    2. Click `Connect to IP`.
+    3. Enter the IP address (IPv4 or IPv6) or a domain of the server.
+    4. Click `Confirm`.
+    5. Enter the port the server is using.
+    6. Click `Confirm`.
+    7. Enter the password (if required, otherwise leave blank).
+    8. Click `Confirm`.
+3. By Steam invite.
+    1. Any player currently connected to the server can send you an invite through Steam as long as you are not currently in a game (in the main menu or Derail Valley not running).
+4. By Steam join.
+    1. With Derail Valley not running, right click on a friend in Steam and request to join their game.
+
+### Port Forwarding
+
+- Default port: 7777
+- Acceptable port range: 1024 to 49151
+- Protocol: UDP (you can also use `Any` if your router supports it)
+- IP versions: Compatible with both IPv4 and IPv6
 
 ## Opening Your Network (Port Forwarding)
 
@@ -72,51 +100,6 @@ To check if IPv6 is available and find your IPv6 address:
    4. Look for "IPv6 Address" in the list
 
 Note: Don't use the IPv6 address shown on "what's my IP" websites, as these often display temporary addresses. The address from `ipconfig` (Windows) or System Preferences (Mac) is the correct one to use for hosting.
-
-## Hosting Your Game
-
-1. Start the game (the Multiplayer mod will load automatically).
-2. Choose the option to host a game.
-3. Select the option to make your game publicly visible.
-
-## Joining Your Game
-
-Thanks to the built-in server browser in the Multiplayer mod, other players can find and join your game automatically if it's set to be publicly visible.
-
-If you want to invite specific friends:
-1. Send them your public IP address (IPv4 or IPv6) and the port number (7777).
-2. They can use this to connect directly to your game.
-
-## Troubleshooting
-
-If players can't join:
-1. Ensure the game is running and set to be publicly visible.
-2. Double-check your port forwarding settings.
-3. Temporarily disable your firewall to test (remember to re-enable it after!).
-4. Verify players are using the correct IP and port if connecting directly.
-
-## CGNAT and Alternative Solutions
-
-If you've tried everything and still can't host, you might be behind CGNAT (Carrier-Grade NAT). In this case, try these alternatives:
-
-1. VPN Services - these will allow you to create private networks with friends:
-   - [Hamachi](https://www.vpn.net/)
-   - [ZeroTier](https://www.zerotier.com/)
-
-2. Tunneling Services - these will allow you to host a public game:
-   - [ngrok](https://ngrok.com/) (Free tier available)
-   - [playit.gg](https://playit.gg/) (Free)
-   - [Tailscale](https://tailscale.com/) (Free tier available)
-
-These services create a virtual network or tunnel, allowing you to play with friends even if direct connections are blocked.
-
-## Future Updates
-
-We're working on making this process easier in the future. We might add:
-- Automatic network configuration
-- Dedicated server options
-
-Stay tuned for updates!
 
 ## Need More Help?
 
