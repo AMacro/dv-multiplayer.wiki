@@ -43,14 +43,14 @@ There are several ways to join a multiplayer game:
 4. By Steam join.
     1. With Derail Valley not running, right click on a friend in Steam and request to join their game.
 
-### Port Forwarding
-
+## Port Forwarding
+Details:
 - Default port: 7777
 - Acceptable port range: 1024 to 49151
 - Protocol: UDP (you can also use `Any` if your router supports it)
 - IP versions: Compatible with both IPv4 and IPv6
 
-## Opening Your Network (Port Forwarding)
+### Opening Your Network (Port Forwarding)
 
 To let others connect to your game, you need to set up port forwarding. Here's how:
 
@@ -74,13 +74,13 @@ To let others connect to your game, you need to set up port forwarding. Here's h
 
 For visual help, search YouTube for "[Your Router Brand] port forwarding guide".
 
-## Finding Your IP Address
+### Finding Your IP Address
 
-### IPv4 Address
+#### IPv4 Address
 1. Visit [whatismyipaddress.com](https://whatismyipaddress.com/)
 2. Look for the IPv4 address
 
-### IPv6 Address
+#### IPv6 Address
 To check if IPv6 is available and find your IPv6 address:
 
 1. Visit [test-ipv6.com](https://test-ipv6.com/) to check if IPv6 is available with your ISP.
