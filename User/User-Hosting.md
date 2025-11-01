@@ -1,4 +1,4 @@
-# Hosting a Game with the Multiplayer Mod
+# Hosting a Game
 
 This guide will help you set up and host a game using the Multiplayer mod. We'll walk you through each step, so don't worry if you're not tech-savvy!
 
@@ -21,27 +21,6 @@ As of release 0.2.0.0 Multiplayer Mod uses Steam's networking API, so port forwa
 9. Choose the maximum number of players (2-10).
 10. If you require port forwarding, enter the port you are using, otherwise you can leave the port at the default '7777'.
 11. Press `Start` and wait for the game to load.
-
-## Joining a Multiplayer Game
-
-There are several ways to join a multiplayer game:
-1. From the Server Browser (using Steam Networking).
-    1. Click `Join Game` on the main menu.
-    2. Choose a game that's either not password protected or that you know the password for.
-    3. Click `Join Game`.
-2. From the Server Browser (using direct connection).
-    1. Click `Join Game` on the main menu.
-    2. Click `Connect to IP`.
-    3. Enter the IP address (IPv4 or IPv6) or a domain of the server.
-    4. Click `Confirm`.
-    5. Enter the port the server is using.
-    6. Click `Confirm`.
-    7. Enter the password (if required, otherwise leave blank).
-    8. Click `Confirm`.
-3. By Steam invite.
-    1. Any player currently connected to the server can send you an invite through Steam as long as you are not currently in a game (in the main menu or Derail Valley not running).
-4. By Steam join.
-    1. With Derail Valley not running, right click on a friend in Steam and request to join their game.
 
 ## Port Forwarding
 Details:
@@ -103,7 +82,6 @@ Note: Don't use the IPv6 address shown on "what's my IP" websites, as these ofte
 
 ## Need More Help?
 
-If you're stuck, don't hesitate to ask for help in our Discord server:
-[Multiplayer Mod Discord Channel](https://discord.com/channels/332511223536943105/1234574186161377363)
+If you're stuck, don't hesitate to ask for help in the [Multiplayer Mod Discord Channel](https://discord.com/channels/332511223536943105/1234574186161377363)
 
 Remember, everyone was new to this once, so don't be afraid to ask questions!

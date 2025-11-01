@@ -1,8 +1,6 @@
-# Mod Compatibility with Multiplayer Mod
-
 Multiplayer mod is generally not compatible with other mods. Unless specifically listed here, you should assume that other mods are incompatible and may cause issues when used alongside the Multiplayer mod.
 
-## Compatibility Categories
+# Compatibility Categories
 
 Mods that are compatible with the Multiplayer mod fall into three categories:
 
@@ -12,7 +10,7 @@ Mods that are compatible with the Multiplayer mod fall into three categories:
 
 Some mods may partially work if both the host and players have them installed. In these cases, all players typically need to perform the same action at roughly the same time for the mod to function correctly.
 
-## Compatible Mods
+# Compatible Mods
 
 The following table lists mods that are known to be compatible with the Multiplayer mod, along with their compatibility category and version requirements:
 
@@ -21,15 +19,15 @@ The following table lists mods that are known to be compatible with the Multipla
 | Remote Dispatcher | Host Only | 0.1.0.0+ | N/A | No effect if clients have this mod |
 | Booklet Organiser | Host Only | 0.1.8.4+ | N/A | No effect if clients have this mod |
 
-## Partially Compatible Mods
+# Partially Compatible Mods
 
 Some mods may work partially with the Multiplayer mod. These mods typically require synchronized actions from all players. If you discover any mods that fall into this category, please let us know so we can update this list.
 
-## Incompatible Mods
+# Incompatible Mods
 
-All mods not listed in the compatibility table above should be considered incompatible with the Multiplayer mod. Using incompatible mods may result in game crashes, desynchronization, or other unexpected behavior.
+All mods not listed in the compatibility table above should be considered incompatible with the Multiplayer mod. Using incompatible mods may result in game crashes, desynchronisation, or other unexpected behavior.
 
-## Reporting Compatibility
+# Reporting Compatibility
 
 If you've tested a mod with the Multiplayer mod and found it to be compatible or partially compatible, please report your findings to our [Discord server](https://discord.com/channels/332511223536943105/1234574186161377363) or through our official channels. Include the following information:
 

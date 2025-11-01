@@ -1,8 +1,7 @@
-# Getting Started
+# The Basics
 Before using the Multiplayer Mod API it is important to understand some basic concepts on how Multiplayer Mod works and the recommended design patterns for working with Multiplayer.
 
-## The Basics
-### Multiplayer Architecture
+## Multiplayer Architecture
 Multiplayer mod is split into two parts, 'host' and 'client'. The host's role is to coordinate the game, keeping all players in sync and to act as a central repository for game saves, including storing the save data of all players. The client's role is to represent a single player, receiving state information from the server and setting the player's game accordingly. The client is also required to notify the the host of any actions a player has taken or wishes to take, e.g. starting a locomotive, completing a job, unloading cargo, etc.
 
 For a multiplayer session to work, ther must be at least one host and zero or more clients. For a standard/self-hosted game, the host will run both a host instance and a client instance. For a dedicated server (not yet implemented), only a host instance will be present.
@@ -13,10 +12,10 @@ The host and clients exchange network messages to synchronise states and events;
 
 Steam's Networking Sockets are used to allow clients and the host to communicate and exchange the messages. All clients connect to the host via these sockets, including the 'local client' on a self-hosted game. Clients do not communicate with each other directly, they send messages/packets to the host. The host will validate the packet and either reject it  or accept and processes the message; in some instances, the host simply relays/forwards the message to other clients.
 
-### Server-authoratative Model
+## Server-authoratative Model
 Most synchronised objects have been designed to be 'server-authoratative'. It is recommended that your mod follows the same design pattern.
 
-#### Host
+### Host
 * Assignings NetIds to synchronised objects when they are created\
 e.g. `TrainCar`, `ItemBase`, `Job`, `Task`, `Player`, etc.
 * Sends creation and deletion events to clients
@@ -24,14 +23,14 @@ e.g. `TrainCar`, `ItemBase`, `Job`, `Task`, `Player`, etc.
 * Receives requests from clients to perform an action\
 e.g. rerail a `TrainCar`, take/complete a `Job`  
 
-#### Clients
+### Clients
 * Instantiate objects as directed by the server, assigning the NetId the server has provided.
 * Should not instantiate objects, unless instructed to do so by the server. i.e. a client should not spawn a `TrainCar` unless the server has instructed it to do so.
 * Should send a request to the server to perform an action (e.g. spawning a car, rerailing a carriage, loading/unloading cargo, etc.); the server should validate the action, and if appropriate, carry it out.
 
   Where local feedback (e.g. sound, rerailment, etc.) is expected, the client should await a response (with suitable time-out) to determine if the action was successful before providing appropriate feedback
 
-### Network Messages / Packets
+## Network Messages / Packets
 Packets are used to send data, object states, events and RPCs across the network. Each packet can be uniquely defined for its purpose, for example, when a player connects your mod may send a `ClientboundMyModSettingsPacket` packet from the server to the new player; upon receiving the packet, your mod on the client side will validate and adopt the settings.
 
 The server and clients *must* register a listener for any packets they may receive. Failing to register a listener for a packet can result in loss of synchronisation if an unregistered packet is received.
@@ -44,7 +43,7 @@ The Multiplayer API provides two interface classes for defining your custom pack
 
 Packets inheriting from `IPacket` will automatically be serialised and deserialised, while packets inheriting from `ISerializablePacket` require you to provide your own serialisation and deserialisation routines.
 
-### Network/Sim Ticks
+## Network/Sim Ticks
 MonoBehaviours call `Update()` as fast as the player's frame rate will allow, i.e. with a frame rate of 60fps, `Update()` will be called 60 times per second. This causes two issues for Multiplayer, the first being each client will likely have a different frame rate, the second being high frame rates will result in many network updates and may flood connections with unnecessary traffic.
 
 Multiplayer mod implements a tick system to help keep everything in sync, regardless of each player's frame rate.
@@ -53,7 +52,7 @@ Multiplayer mod implements a tick system to help keep everything in sync, regard
 
 , which  Various components of Multiplayer subscribe to the `OnTick` event and use this to 
 
-## Project Setup
+# Project Setup
 1. Add a reference to the Multiplayer Mod API
    * Add the Multiplayer Mod API [NuGet package]() through your package manager\
      Or
