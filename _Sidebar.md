@@ -44,7 +44,6 @@
 * [[Incompatible Mods|User-Compatibility#incompatible-mods]]
 * [[Reporting Compatibility|User-Compatibility#reporting-compatibility]]
 </details>
-&nbsp;
 
 # [[Mod Developers|API-Overview]]
 
