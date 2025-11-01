@@ -5,10 +5,10 @@ The Derail Valley Multiplayer Mod adds multiplayer capabilities to [Derail Valle
 At present, this mod only supports Steam versions of the game; Meta Store versions are not supported, but support *may* be added in the future. Pirated versions are not supported and there is no intention to support them in the future, support the developers and buy a legitimate copy!.
 
 ## Using the Mod
-For users wanting to install the multiplayer mod, please see the [End User](End-User/Home) instructions.
+For users wanting to install the multiplayer mod, please see the [[instructions|User-Home]].
 
 
-For mod developers wanting to make their mod compatible with multiplayer or set the compatibility status of your mod, please se the [Mod API](Mod-API/Home) documentation.
+For mod developers wanting to make their mod compatible with multiplayer or set the compatibility status of your mod, please see the [[Mod API|API-Home]] documentation.
 
 
 ## Current Features
