@@ -1,6 +1,4 @@
 
-## Installation Instructions
-
 ## Prerequisites
 1. Own the Steam version of the game (Meta Store and pirated versions do not work)
 2. Unity Mod Manager (UMM) installed and working

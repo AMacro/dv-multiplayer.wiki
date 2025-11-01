@@ -30,12 +30,12 @@ If your mod:
 * Is already compatible with multiplayer without integration (e.g. [Booklet Organizer](https://www.nexusmods.com/derailvalley/mods/322), [Custom Cargo](https://www.nexusmods.com/derailvalley/mods/907) (CC based mods), etc.)
 * Is incompatible with multiplayer[<sup>1</sup>](#footnote-1)
 
-Please see [Declaring Compatibility](Compatibility) for instructions on using `info.json` file to declare compatibility.
+Please see [[Declaring Compatibility|API-Compatibility]] for instructions on using `info.json` file to declare compatibility.
 
 If your mod:
 * Needs to integrate with Multiplayer
 
-Please see [Getting Started](Getting-Started) to learn about the basic concepts Multiplayer Mod uses and a guide to using the API.
+Please see [[Getting Started|API-Getting-Started]] to learn about the basic concepts Multiplayer Mod uses and a guide to using the API.
 
 <br>
 

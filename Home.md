@@ -1,5 +1,3 @@
-Welcome to the Derail Valley Multiplayer Mod wiki!
-
 # Introduction
 
 The Derail Valley Multiplayer Mod adds multiplayer capabilities to [Derail Valley](https://store.steampowered.com/app/588030/Derail_Valley/).

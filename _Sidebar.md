@@ -1,9 +1,9 @@
 # [[Home]]
 
-# [[Mod Users|Home]]
-* [[Installing|Installation-Instructions]]
-* [[Hosting]]
-* [[Mod Compatibility]]
+# [[Mod Users|User-Home]]
+* [[Installing|User-Installation]]
+* [[Hosting|User-Hosting]]
+* [[Mod Compatibility|User-Compatibility]]
   
 # [[Mod Developers|API-Home]]
 * [[API Overview|API-Home]]
