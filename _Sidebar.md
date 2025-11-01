@@ -7,4 +7,4 @@
   
 # [[Mod Developers|API-Home]]
 * [[API Overview|API-Home]]
-* [[Getting-Started]]
+* [[Getting Started|API-Getting-Started]]
