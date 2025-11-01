@@ -1,5 +1,3 @@
-# Hosting a Game
-
 This guide will help you set up and host a game using the Multiplayer mod. We'll walk you through each step, so don't worry if you're not tech-savvy!
 
 Note: Dedicated servers are not supported, we hope to add this in the future.

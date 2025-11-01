@@ -1,12 +1,12 @@
 The Derail Valley Multiplayer Mod adds multiplayer capabilities to [Derail Valley](https://store.steampowered.com/app/588030/Derail_Valley/).
 
-At present, this mod only supports Steam versions of the game; Meta Store versions are not supported, but support *may* be added in the future. Pirated versions are not supported and there is no intention to support them in the future, support the developers and buy a legitimate copy!.
+At present, this mod only supports Steam versions of the game; Meta Store versions are not supported, but support *may* be added in the future. Pirated versions are not supported; please support Altfuture and buy a legitimate copy!
 
 ## Using the Mod
 For users wanting to install the multiplayer mod, please see the [[instructions|User-Home]].
 
 
-For mod developers wanting to make their mod compatible with multiplayer or set the compatibility status of your mod, please see the [[Mod API|API-Home]] documentation.
+For mod developers wanting to make their mod compatible with multiplayer or set the compatibility status of your mod, please see the [[Mod API|API-Overview]] documentation.
 
 
 ## Current Features
@@ -16,7 +16,7 @@ For mod developers wanting to make their mod compatible with multiplayer or set 
 * Train sync
 * Job sync
 * Date/time sync
-* Anime Character
+* Anime Character (Unity-Chan!)
 * Steam Networking
   * No port forwarding required!
   * Lobby browser

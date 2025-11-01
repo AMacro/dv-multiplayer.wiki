@@ -1,19 +1,21 @@
 # The Basics
-Before using the Multiplayer Mod API it is important to understand some basic concepts on how Multiplayer Mod works and the recommended design patterns for working with Multiplayer.
+Before using the Multiplayer Mod API it is important to understand some basic concepts Multiplayer Mod uses and the recommended design patterns for working with Multiplayer Mod.
 
 ## Multiplayer Architecture
 Multiplayer mod is split into two parts, 'host' and 'client'. The host's role is to coordinate the game, keeping all players in sync and to act as a central repository for game saves, including storing the save data of all players. The client's role is to represent a single player, receiving state information from the server and setting the player's game accordingly. The client is also required to notify the the host of any actions a player has taken or wishes to take, e.g. starting a locomotive, completing a job, unloading cargo, etc.
 
-For a multiplayer session to work, ther must be at least one host and zero or more clients. For a standard/self-hosted game, the host will run both a host instance and a client instance. For a dedicated server (not yet implemented), only a host instance will be present.
+For a multiplayer session to work, there must be at least one host and zero or more clients. For a standard/self-hosted game, the host will run both a host instance and a client instance. For a dedicated server (not yet implemented), only a host instance will be present.
 
+### Network Ids
 To synchronise objects across players/clients, each object to be synchronised is given a network ID (NetId). NetIds are unique for the object *type*, but are *not* globally unique, i.e. a `TrainCar`, `Job` and `RailTrack` can all have a NetId of '1'; this means the NetId alone is insufficient for identifying the object.
 
 The host and clients exchange network messages to synchronise states and events; the NetIds are used in these messages to identify the object to be created, updated, or destroyed. 
 
+### Communication / Transport Layer
 Steam's Networking Sockets are used to allow clients and the host to communicate and exchange the messages. All clients connect to the host via these sockets, including the 'local client' on a self-hosted game. Clients do not communicate with each other directly, they send messages/packets to the host. The host will validate the packet and either reject it  or accept and processes the message; in some instances, the host simply relays/forwards the message to other clients.
 
-## Server-authoratative Model
-Most synchronised objects have been designed to be 'server-authoratative'. It is recommended that your mod follows the same design pattern.
+## Server-authoritative Model
+Most synchronised objects have been designed to be 'server-authoritative'. It is recommended that your mod follows the same design pattern.
 
 ### Host
 * Assignings NetIds to synchronised objects when they are created\
@@ -48,16 +50,21 @@ MonoBehaviours call `Update()` as fast as the player's frame rate will allow, i.
 
 Multiplayer mod implements a tick system to help keep everything in sync, regardless of each player's frame rate.
 
- The client and the server generate 24 network ticks per second, with a tick occuring on average every 41.6 ms.
+The client and the server generate 24 network ticks per second, with a tick occuring on average every 41.6 ms.
 
-, which  Various components of Multiplayer subscribe to the `OnTick` event and use this to 
+Various components of the Multiplayer mod subscribe to the `OnTick` event and use this to dispatch updates to clients or the server.
 
 # Project Setup
-1. Add a reference to the Multiplayer Mod API
-   * Add the Multiplayer Mod API [NuGet package]() through your package manager\
-     Or
-   * Add a reference to `MultiplayerAPI.dll` in the Multiplayer Mod folder (usually `C:\Program Files (x86)\Steam\steamapps\common\Derail Valley\Mods\Multiplayer\`)
-2. Choose how the your mod will check for Multiplayer and consume the API
+Setting up your project to consume the API requires several key steps:
+1. Decide how you will load and consume the API
+2. Add a reference to the Multiplayer Mod API
+3. Register your mod's compatibility
+4. Setup callbacks for `ServerStarted`, `ClientStarted`, `ServerStopped` and `ClientStopped` events
+5. Setup callbacks for auxiliary events, e.g. player connection, packet arrival, sim ticks, etc.
+   
+## Loading the API
+
+Choose how the your mod will check for Multiplayer and consume the API
    * If your mod does not need to apply patches before Multiplayer, update your `info.json` to include a `LoadAfter` to ensure Multiplayer Mod has loaded and initialised the correct version of `MultiplayerAPI.dll`:
         ```json
         {
@@ -67,9 +74,24 @@ Multiplayer mod implements a tick system to help keep everything in sync, regard
         }
         ```
    * If your mod does need to apply patches before Multiplayer has loaded and initialised you will need to use `UnityModManager.ModEntry` to check for Multiplayer and initialise the API
-3. Register your mod's compatibility
-4. Setup callbacks for `ServerStarted` and `ClientStarted` and create handlers for these events
-   * When the `ServerStarted` event is triggered, the server should :
+  
+### Static Linking
+
+
+### Dynamic Linking with Reflection
+
+### Static Linking with Shim
+
+## Referencing the API
+* Add the Multiplayer Mod API [NuGet package]() through your package manager\
+     Or
+   * Add a reference to `MultiplayerAPI.dll` in the Multiplayer Mod folder (usually `C:\Program Files (x86)\Steam\steamapps\common\Derail Valley\Mods\Multiplayer\`)
+
+## Registering Compatibility
+
+## Setting up Server and Client Callbacks
+
+* When the `ServerStarted` event is triggered, the server should :
      * Register for `PlayerConnected`/`PlayerDisconnected` events if the server needs to be aware of a new client joining or a client disconnecting
      * Register for `PlayerReady` events if the server needs to do anything once the client's world has finished loading
      * Register for `OnTick` events if messages need to be sent periodically
@@ -81,7 +103,9 @@ Multiplayer mod implements a tick system to help keep everything in sync, regard
      * Register for `OnTick` events if messages need to be sent periodically
      * Register any custom packets the client may receive (these should be the packets your mod will receive from the server)
      * Register a 'ReadyBlock' to prevent the game state sync from starting until your mod has loaded all assets and received any settings/states required
-5. Setup callbacks for `ServerStopped` and `ClientStopped` and create handlers for these events\
-   The handlers should complete any cleanup required.
-   
 
+### Registering for Player Connect/Disconnect Events
+
+### Registering for Player Ready Events (Server Only)
+
+### Registering for Other Events
