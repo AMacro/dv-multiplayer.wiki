@@ -26,11 +26,11 @@ The aim of the API is to provide a stable interface, regardless of what changes 
 There are several ways to consume the API; the most appropriate way will depend on the individual mod’s requirements.
 
 If your mod:
-* Is a client-sided tool/enhancement (e.g. [Runtime Unity Editor](https://www.nexusmods.com/site/mods/41), [LightingOverhaul](https://www.nexusmods.com/derailvalley/mods/1240), etc.)
-* Is already compatible with multiplayer without integration (e.g. [Booklet Organizer](https://www.nexusmods.com/derailvalley/mods/322), [Custom Cargo](https://www.nexusmods.com/derailvalley/mods/907) (CC based mods), etc.)
+* Is a client-sided tool/enhancement (e.g. [Runtime Unity Editor](https://github.com/ManlyMarco/RuntimeUnityEditor/releases), [LightingOverhaul](https://www.nexusmods.com/derailvalley/mods/1240), etc.)
+* Is already compatible with multiplayer without integration (e.g. [Booklet Organizer](https://www.nexusmods.com/derailvalley/mods/322), [Custom Cargo](https://www.nexusmods.com/derailvalley/mods/907) (and Custom Cargo based mods), etc.)
 * Is incompatible with multiplayer[<sup>1</sup>](#footnote-1)
 
-Please see [[Declaring Compatibility|API-Compatibility]] for instructions on using `info.json` file to declare compatibility.
+Please see [[Declaring Compatibility|API-Compatibility]] for instructions on using the `Info.json` file to declare compatibility.
 
 If your mod:
 * Needs to integrate with Multiplayer

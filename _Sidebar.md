@@ -66,4 +66,17 @@
   * [[Network Messages / Packets|API-Getting-Started#network-messages--packets]]
   * [[Network/Sim Ticks|API-Getting-Started#networksim-ticks]]
 * [[Project Setup|API-Getting-Started#Project-Setup]]
+  * [[Choose Your Implementation Method|API-Getting-Started#choose-your-implementation-method]]
+  * [[Implementation Methods|API-Getting-Started#implementation-methods]]
+  * [[Register Your Mod's Compatibility State|API-Getting-Started#register-your-mods-compatibility-state]]
+  * [[Setup Callbacks for Client/Server Start/Stop|API-Getting-Started#setup-callbacks-for-clientserver-startstop]]
+  * [[Define Custom Packets|API-Getting-Started#define-custom-packets]]
+  * [[Setup Callbacks for Auxiliary Events|API-Getting-Started#setup-callbacks-for-auxiliary-events]]
+</details>
+
+<details>
+    <summary>[[API Reference|API-Reference]]</summary>
+    
+* [[API Compatibility|API-Compatibility]]
+* [[Packets|API-Packets]]
 </details>

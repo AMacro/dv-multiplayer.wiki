@@ -22,7 +22,8 @@ This folder should be easy to access and will contain the UMM installer, which a
    <div style="display: flex;">
          <img src="https://github.com/user-attachments/assets/e88c178e-4273-40e7-8ec1-7bbbab232e3c" alt="Game Dropdown" style="width: 200px; margin-right: 10px; float: left;">
    </div>
-3. Set the 'Game Folder' path to your Derail Valley installation directory (where the game’s executable is located)
+3. The game's folder is usually detected automatically, however if it has not been detected, set the 'Folder' path to your Derail Valley installation directory (where the game’s executable is located)
+
    <div style="display: flex;">
          <img src="https://github.com/user-attachments/assets/f32cbb1a-e1a4-45b4-91de-f56ee4944592" alt="Game Folder Path" style="width: 200px; margin-right: 10px; float: left;">
    </div>
