@@ -1,4 +1,3 @@
-# Declaring Compatibility
 All mods start with an ‘Undefined’ compatibility state and can declare their compatibility either through an `Info.json` entry or programmatically with an API call.
 
 There are a handful of hard-coded states for some known mods, however, these can be overridden.
