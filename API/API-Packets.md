@@ -27,11 +27,13 @@ Packets are reused by the system. If a received packet and its data are not goin
 
 To maintain clarity and consistency, it's recommended to follow these naming conventions for your packets:
 
-* **`ClientBound`** - Packets sent from the server to one or more clients (e.g. `ClientBoundMyModSettingsPacket`)
-* **`ServerBound`** - Packets sent from a client to the server (e.g. `ServerBoundMyModActionPacket`)
-* **`Common`** - Packets that can be sent in either direction (e.g. `CommonMyModWidgetInteractionPacket`)
-
-Suffix all packet class names with `Packet` for easy identification.
+1. Prefix the packet class name with the direction
+   * **`ClientBound`** - Packets sent from the server to one or more clients (e.g. `ClientBoundMyModSettingsPacket`)
+   * **`ServerBound`** - Packets sent from a client to the server (e.g. `ServerBoundMyModActionPacket`)
+   * **`Common`** - Packets that can be sent in either direction (e.g. `CommonMyModWidgetInteractionPacket`)
+2. Include an identifier for your mod, e.g. `PJ` for 'Passenger Jobs' mod.
+3. Describe the packet's data `WidgetCreation`
+4. Suffix all packet class names with `Packet` for easy identification.
 
 # Defining Packets
 

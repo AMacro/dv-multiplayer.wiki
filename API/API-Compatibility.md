@@ -10,7 +10,7 @@ If a mod declares compatibility through more than one method, precedence is as f
 
 ## Hardcoded States
 
-Current hard-coded [compatibility states](api-reference#multiplayercompatibility-enum):
+Current hard-coded [compatibility states](api-reference#multiplayercompatibility):
 * [Booklet Organizer](https://www.nexusmods.com/derailvalley/mods/322) – Host
 * [Comms Radio API](https://www.nexusmods.com/derailvalley/mods/813) – Client
 * [Custom Cargo](https://www.nexusmods.com/derailvalley/mods/907) - All
@@ -22,7 +22,7 @@ Current hard-coded [compatibility states](api-reference#multiplayercompatibility
 
 ## Info.json Method
 Mods not requiring API usage should add a `MultiplayerCompatibility` entry to their `Info.json`.
-This entry and its value are case-sensitive. See [Multiplayer Compatibility Enum](api-reference#multiplayercompatibility-enum) for possible values and their meanings.
+This entry and its value are case-sensitive. See [Multiplayer Compatibility Enum](api-reference#multiplayercompatibility) for possible values and their meanings.
 
 Example for a mod that does not work with Multiplayer:
 
@@ -38,7 +38,7 @@ Example for a mod that does not work with Multiplayer:
 
 ## Programmatically
 Mods referencing the API should call `IMultiplayerAPI.SetModCompatibility()` and pass in the mod's `ModEntry.Info.Id` and compatibility state.
-See [Multiplayer Compatibility Enum](api-reference#multiplayercompatibility-enum) for possible values and their meanings.
+See [Multiplayer Compatibility Enum](api-reference#multiplayercompatibility) for possible values and their meanings.
 
 Example for a mod required on the host and all clients:
 
