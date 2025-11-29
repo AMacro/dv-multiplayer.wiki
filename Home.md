@@ -14,6 +14,7 @@ For mod developers wanting to make their mod compatible with multiplayer or set 
   * Shared licences
   * Shared wallet
 * Train sync
+* Manual Service
 * Job sync
 * Date/time sync
 * Anime Character (Unity-Chan!)
@@ -26,7 +27,6 @@ For mod developers wanting to make their mod compatible with multiplayer or set 
 * Dedicated servers
 * Item Sync
 * Demonstrator vehicles (partially supported)
-* Manual Service
 * Multiple/alternate characters
 * Company mode
 * Clients can not call work trains
