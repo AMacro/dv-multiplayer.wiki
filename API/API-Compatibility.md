@@ -15,6 +15,7 @@ Current hard-coded [compatibility states](api-reference#multiplayercompatibility
 * [Comms Radio API](https://www.nexusmods.com/derailvalley/mods/813) – Client
 * [Custom Cargo](https://www.nexusmods.com/derailvalley/mods/907) - All
 * [Discord Rich Presence](https://www.nexusmods.com/derailvalley/mods/1134) – Client
+* [Improved Job Overview](https://www.nexusmods.com/derailvalley/mods/776) - Client
 * [Language Helper](https://www.nexusmods.com/derailvalley/mods/823) – Client
 * [LightingOverhaul](https://www.nexusmods.com/derailvalley/mods/1240) – Client
 * [Remote Dispatch](https://www.nexusmods.com/derailvalley/mods/328) – Client

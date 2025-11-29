@@ -459,18 +459,68 @@ When this method returns, contains the object associated with the NetId, if foun
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 `True` if the object was found; otherwise, `false`.
 
-### **RegisterPaintTheme(String)**
+### **TryGetNetId&lt;T&gt;(T, UInt32&)**
 
-Registers a PaintTheme and returns its ID.
+Gets the NetId for an object.
 
 ```csharp
-uint RegisterPaintTheme(string assetName)
+bool TryGetNetId<T>(T obj, UInt32& netId)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`obj` T<br>
+The object you want the NetId for.
+
+`netId` [UInt32&](https://docs.microsoft.com/en-us/dotnet/api/system.uint32&)<br>
+When this method returns, contains the NetId associated with the specified object, if found; otherwise, 0.
+
+#### Returns
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`True` if a NetId for the object was found; otherwise, `false`.
+
+### **TryGetObjectFromNetId&lt;T&gt;(UInt32, T&)**
+
+Gets the object for a NetId.
+
+```csharp
+bool TryGetObjectFromNetId<T>(uint netId, T& obj)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`netId` [UInt32](https://docs.microsoft.com/en-us/dotnet/api/system.uint32)<br>
+The non-zero NetId for the object.
+
+`obj` T&<br>
+When this method returns, contains the object associated with the NetId, if found; otherwise `null`.
+
+#### Returns
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`True` if the object was found; otherwise, `false`.
+
+### **RegisterPaintTheme(PaintTheme)**
+
+Registers a PaintTheme and returns its netId.
+
+```csharp
+uint RegisterPaintTheme(PaintTheme theme)
 ```
 
 #### Parameters
 
-`assetName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
-The string representing the `PaintTheme.AssetName`.
+`theme` PaintTheme<br>
+The `DV.Customization.Paint.PaintTheme` to be registered.
 
 #### Returns
 
@@ -481,22 +531,26 @@ Non-zero, unique Id if the theme was successfully registered, otherwise 0.
 
 PaintThemes must be registered each time the client or server starts, registration is not persistent across sessions.
 
-### **UnregisterPaintTheme(UInt32)**
+### **UnregisterPaintTheme(PaintTheme)**
 
 Unregisters a PaintTheme.
 
 ```csharp
-void UnregisterPaintTheme(uint themeId)
+void UnregisterPaintTheme(PaintTheme theme)
 ```
 
 #### Parameters
 
-`themeId` [UInt32](https://docs.microsoft.com/en-us/dotnet/api/system.uint32)<br>
-The Id of the PaintTheme to be unregistered.
+`theme` PaintTheme<br>
+The `DV.Customization.Paint.PaintTheme` to be unregistered.
+
+**Remarks:**
+
+Base game PaintThemes cannot be unregistered.
 
 ### **RegisterTaskType&lt;TCustomTask, TTaskNetworkData&gt;(TaskType)**
 
-Registers a [TaskNetworkData&lt;T&gt;](#tasknetworkdatalttgt) serialiser/deserialiser for a custom  type for multiplayer synchronisation.
+Registers a [TaskNetworkData&lt;T&gt;](#tasknetworkdatalttgt) serialiser/deserialiser for a custom `DV.Logic.Job.Task` type for multiplayer synchronisation.
 
 ```csharp
 bool RegisterTaskType<TCustomTask, TTaskNetworkData>(TaskType taskType)
@@ -505,7 +559,7 @@ bool RegisterTaskType<TCustomTask, TTaskNetworkData>(TaskType taskType)
 #### Type Parameters
 
 `TCustomTask`<br>
-The concrete  type to register.
+The concrete `DV.Logic.Job.Task` type to register.
 
 `TTaskNetworkData`<br>
 The [TaskNetworkData&lt;T&gt;](#tasknetworkdatalttgt) type that handles serialisation and deserialisation for .
@@ -514,7 +568,7 @@ The [TaskNetworkData&lt;T&gt;](#tasknetworkdatalttgt) type that handles serialis
 #### Parameters
 
 `taskType` TaskType<br>
-The  enum value associated with this task type.
+The `DV.Logic.Job.TaskType` enum value associated with this task type.
 
 #### Returns
 
@@ -528,7 +582,7 @@ This method automatically handles conversion by instantiating , calling its
 
 ### **UnregisterTaskType&lt;TCustomTask&gt;(TaskType)**
 
-Unregisters a previously registered custom  type.
+Unregisters a previously registered custom `DV.Logic.Job.Task` type.
 
 ```csharp
 bool UnregisterTaskType<TCustomTask>(TaskType taskType)
@@ -537,12 +591,12 @@ bool UnregisterTaskType<TCustomTask>(TaskType taskType)
 #### Type Parameters
 
 `TCustomTask`<br>
-The concrete  type to unregister.
+The concrete `DV.Logic.Job.Task` type to unregister.
 
 #### Parameters
 
 `taskType` TaskType<br>
-The  enum value associated with the task type to unregister.
+The `DV.Logic.Job.TaskType` enum value associated with the task type to unregister.
 
 #### Returns
 
@@ -556,7 +610,7 @@ This method allows removal of custom or extended task types from the multiplayer
 
 ### **ConvertTasks(IEnumerable&lt;Task&gt;)**
 
-Converts an IEnumerable collection of  into an array of [TaskNetworkData](#tasknetworkdata).
+Converts an IEnumerable collection of `DV.Logic.Job.Task` into an array of [TaskNetworkData](#tasknetworkdata).
 
 ```csharp
 TaskNetworkData[] ConvertTasks(IEnumerable<Task> tasks)
@@ -574,7 +628,7 @@ An array of [TaskNetworkData](#tasknetworkdata) representing the tasks.
 
 ### **ConvertTask(Task)**
 
-Converts a  into a [TaskNetworkData](#tasknetworkdata).
+Converts a `DV.Logic.Job.Task` into a [TaskNetworkData](#tasknetworkdata).
 
 ```csharp
 TaskNetworkData ConvertTask(Task task)
@@ -592,7 +646,7 @@ A [TaskNetworkData](#tasknetworkdata) representing the task.
 
 ### **ConvertTask(TaskType)**
 
-Retrieves a [TaskNetworkData](#tasknetworkdata) for the specified .
+Retrieves a [TaskNetworkData](#tasknetworkdata) for the specified `DV.Logic.Job.TaskType`.
 
 ```csharp
 TaskNetworkData ConvertTask(TaskType taskType)
@@ -706,6 +760,68 @@ When this method returns, contains the object associated with the network identi
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 `true` if the object was successfully retrieved; otherwise, `false`.
+
+### **TryGetNetId&lt;T&gt;(T, UInt32&)**
+
+Attempts to retrieve the network identifier for the specified object.
+
+```csharp
+bool TryGetNetId<T>(T obj, UInt32& netId)
+```
+
+#### Type Parameters
+
+`T`<br>
+The type of object to get the network ID for. Must be a reference type.
+
+#### Parameters
+
+`obj` T<br>
+The object to get the network identifier for.
+
+`netId` [UInt32&](https://docs.microsoft.com/en-us/dotnet/api/system.uint32&)<br>
+When this method returns, contains the network identifier associated with the object if found; 
+ otherwise, the default value for the type.
+
+#### Returns
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`true` if the network identifier was successfully retrieved; otherwise, `false`.
+
+**Remarks:**
+
+This method is for network identifiers represented as unsigned 32-bit integers, and is typically used where V2 types are involved.
+
+### **TryGetObject&lt;T&gt;(UInt32, T&)**
+
+Attempts to retrieve the object associated with the specified network identifier.
+
+```csharp
+bool TryGetObject<T>(uint netId, T& obj)
+```
+
+#### Type Parameters
+
+`T`<br>
+The type of object to retrieve. Must be a reference type.
+
+#### Parameters
+
+`netId` [UInt32](https://docs.microsoft.com/en-us/dotnet/api/system.uint32)<br>
+The network identifier of the object to retrieve.
+
+`obj` T&<br>
+When this method returns, contains the object associated with the network identifier if found; 
+ otherwise, the default value for the type.
+
+#### Returns
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`true` if the object was successfully retrieved; otherwise, `false`.
+
+**Remarks:**
+
+This method is for network identifiers represented as unsigned 32-bit integers, and is typically used where V2 types are involved.
 
 ---
 <br></br>
@@ -840,7 +956,7 @@ public abstract TrainCar OccupiedCar { get; }
 #### Property Value
 
 TrainCar<br>
-The  instance the player is on, or `null` if the player is not on any car.
+The `TrainCar` instance the player is on, or `null` if the player is not on any car.
 
 ---
 <br></br>
@@ -1474,7 +1590,7 @@ public ushort TaskNetId { get; set; }
 ### **State**
 
 Gets or sets the current state of the task.
- See  for possible values.
+ See `DV.Logic.Job.TaskState` for possible values.
 
 ```csharp
 public TaskState State { get; set; }
@@ -1535,7 +1651,7 @@ public float TimeLimit { get; set; }
 ### **TaskType**
 
 Gets or sets the type of the task.
- See  for possible values.
+ See `DV.Logic.Job.TaskType` for possible values.
 
 ```csharp
 public TaskType TaskType { get; set; }
@@ -1571,7 +1687,7 @@ The [BinaryWriter](https://docs.microsoft.com/en-us/dotnet/api/system.io.binaryw
 
 **Remarks:**
 
-The first line of the implementation should call .
+The first line of the implementation should call `MPAPI.Types.TaskNetworkData`1.SerializeCommon(System.IO.BinaryWriter)`.
 
 ### **Deserialize(BinaryReader)**
 
@@ -1589,11 +1705,11 @@ The [BinaryReader](https://docs.microsoft.com/en-us/dotnet/api/system.io.binaryr
 
 **Remarks:**
 
-The first line of the implementation should call .
+The first line of the implementation should call `MPAPI.Types.TaskNetworkData`1.DeserializeCommon(System.IO.BinaryReader)`.
 
 ### **ToTask(Dictionary`2&)**
 
-Converts this [TaskNetworkData](#tasknetworkdata) instance into a  object
+Converts this [TaskNetworkData](#tasknetworkdata) instance into a `DV.Logic.Job.Task` object
  compatible with the job/task system, and adds them to the provided dictionary.
 
 ```csharp
@@ -1603,17 +1719,17 @@ public abstract Task ToTask(Dictionary`2& netIdToTask)
 #### Parameters
 
 `netIdToTask` [Dictionary`2&](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2&)<br>
-A reference to a [Dictionary&lt;TKey, TValue&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2) that will be populated with deserialized  instances.
- Each key is a netTaskId (`ushort`), and each value is the corresponding  object.
+A reference to a [Dictionary&lt;TKey, TValue&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2) that will be populated with deserialized `DV.Logic.Job.Task` instances.
+ Each key is a netTaskId (`ushort`), and each value is the corresponding `DV.Logic.Job.Task` object.
 
 #### Returns
 
 Task<br>
-A  instance representing the deserialized data.
+A `DV.Logic.Job.Task` instance representing the deserialized data.
 
 **Remarks:**
 
-Implementations should add all relevant  instances to `netIdToTask`.
+Implementations should add all relevant `DV.Logic.Job.Task` instances to `netIdToTask`.
  This allows aggregation of multiple tasks from different [TaskNetworkData](#tasknetworkdata) objects into a single dictionary.
 
 ### **GetCars()**
@@ -1639,7 +1755,7 @@ A list of car IDs relevant to the task.
 Namespace: MPAPI.Types
 
 Generic abstract base class providing type-safe conversion for serialising and deserialising job task data.
- Inherit from this class to implement serialisers for custom  types.
+ Inherit from this class to implement serialisers for custom `DV.Logic.Job.Task` types.
 
 ```csharp
 public abstract class TaskNetworkData<T> : TaskNetworkData
@@ -1669,7 +1785,7 @@ public ushort TaskNetId { get; set; }
 ### **State**
 
 Gets or sets the current state of the task.
- See  for possible values.
+ See `DV.Logic.Job.TaskState` for possible values.
 
 ```csharp
 public TaskState State { get; set; }
@@ -1730,7 +1846,7 @@ public float TimeLimit { get; set; }
 ### **TaskType**
 
 Gets or sets the type of the task.
- See  for possible values.
+ See `DV.Logic.Job.TaskType` for possible values.
 
 ```csharp
 public TaskType TaskType { get; set; }
@@ -1752,7 +1868,7 @@ protected TaskNetworkData()
 
 ### **FromTask(Task)**
 
-Populates this [TaskNetworkData](#tasknetworkdata) instance from the specified  object.
+Populates this [TaskNetworkData](#tasknetworkdata) instance from the specified `DV.Logic.Job.Task` object.
 
 ```csharp
 public abstract T FromTask(Task task)
@@ -1761,7 +1877,7 @@ public abstract T FromTask(Task task)
 #### Parameters
 
 `task` Task<br>
-The  to extract data from.
+The `DV.Logic.Job.Task` to extract data from.
 
 #### Returns
 
@@ -1774,7 +1890,7 @@ This method is called by Multiplayer mod when serialising a job.
 
 ### **FromTaskCommon(Task)**
 
-Extracts and populates the common task data fields from the specified  object.
+Extracts and populates the common task data fields from the specified `DV.Logic.Job.Task` object.
  Should be called as the first step in the `FromTask` implementation of derived classes.
 
 ```csharp
@@ -1784,11 +1900,11 @@ protected void FromTaskCommon(Task task)
 #### Parameters
 
 `task` Task<br>
-The  to extract data from.
+The `DV.Logic.Job.Task` to extract data from.
 
 ### **ToTaskCommon(Task)**
 
-Populates common task data fields to the specified  object.
+Populates common task data fields to the specified `DV.Logic.Job.Task` object.
  Should be called after the new task has been instantiated `ToTask` implementation of derived classes.
 
 ```csharp
@@ -1798,7 +1914,7 @@ protected void ToTaskCommon(Task task)
 #### Parameters
 
 `task` Task<br>
-The  to populate.
+The `DV.Logic.Job.Task` to populate.
 
 ### **SerializeCommon(BinaryWriter)**
 
@@ -1882,7 +1998,7 @@ The [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32) array to s
 
 ### **WriteVector3(BinaryWriter, Vector3)**
 
-Serialises a .
+Serialises a `UnityEngine.Vector3`.
 
 ```csharp
 public static void WriteVector3(BinaryWriter writer, Vector3 vector)
@@ -1894,11 +2010,11 @@ public static void WriteVector3(BinaryWriter writer, Vector3 vector)
 The [BinaryWriter](https://docs.microsoft.com/en-us/dotnet/api/system.io.binarywriter) to write to.
 
 `vector` Vector3<br>
-The  to serialise.
+The `UnityEngine.Vector3` to serialise.
 
 ### **WriteQuaternion(BinaryWriter, Quaternion)**
 
-Serialises a .
+Serialises a `UnityEngine.Quaternion`.
 
 ```csharp
 public static void WriteQuaternion(BinaryWriter writer, Quaternion quaternion)
@@ -1910,7 +2026,7 @@ public static void WriteQuaternion(BinaryWriter writer, Quaternion quaternion)
 The [BinaryWriter](https://docs.microsoft.com/en-us/dotnet/api/system.io.binarywriter) to write to.
 
 `quaternion` Quaternion<br>
-The  to serialise.
+The `UnityEngine.Quaternion` to serialise.
 
 ### **ReadUShortArray(BinaryReader)**
 
@@ -1950,7 +2066,7 @@ The deserialised [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int3
 
 ### **ReadVector3(BinaryReader)**
 
-Deserialises a .
+Deserialises a `UnityEngine.Vector3`.
 
 ```csharp
 public static Vector3 ReadVector3(BinaryReader reader)
@@ -1964,11 +2080,11 @@ The [BinaryReader](https://docs.microsoft.com/en-us/dotnet/api/system.io.binaryr
 #### Returns
 
 Vector3<br>
-The deserialised .
+The deserialised `UnityEngine.Vector3`.
 
 ### **ReadQuaternion(BinaryReader)**
 
-Deserialises a .
+Deserialises a `UnityEngine.Quaternion`.
 
 ```csharp
 public static Quaternion ReadQuaternion(BinaryReader reader)
@@ -1982,7 +2098,7 @@ The [BinaryReader](https://docs.microsoft.com/en-us/dotnet/api/system.io.binaryr
 #### Returns
 
 Quaternion<br>
-The deserialised .
+The deserialised `UnityEngine.Quaternion`.
 
 ---
 <br></br>

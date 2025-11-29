@@ -17,7 +17,9 @@ Packets received by clients and the server are validated and either rejected or 
 ### Network IDs
 To synchronise objects across players/clients, each object to be synchronised is given a network ID (NetId). NetIds are unique for the object *type*, but are *not* globally unique, i.e. a `TrainCar`, `Job` and `RailTrack` can all have a NetId of '1'; this means the NetId alone is insufficient for identifying the object.
 
-NetIds are used in in the packets between host and clients to identify the object to be created, updated, or destroyed. 
+NetIds are used in the packets between host and clients to identify the object to be created, updated, or destroyed.
+
+Most NetIds are `ushort` types, however special cases do exist where a `uint` is used; the list of objects and their NetId types can be found XXXX
 
 ## Server-authoritative Model
 Most synchronised objects have been designed to be 'server-authoritative'. It is recommended that your mod follows the same design pattern.
@@ -290,7 +292,7 @@ Don't add references to `MultiplayerAPI.dll` in your **main mod project**, doing
    ```
 
 2. **Add API Reference to your integration project:**
-    - Via NuGet: Install the [Multiplayer Mod API package](todo:Nuget/Link)
+    - Via NuGet: Install the [Multiplayer Mod API package](https://www.nuget.org/packages/DVMultiplayerAPI)
     - Or manually: Reference `MultiplayerAPI.dll` from `Mods\Multiplayer\` folder
 
 3. **Create Bootstrap class in your integration project:**
