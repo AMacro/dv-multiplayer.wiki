@@ -175,7 +175,7 @@ Don't add references to `MultiplayerAPI.dll`, doing so will create a hard depend
             if (_mpVersion == null)
               return string.Empty;
 
-            return (string)_mp_Version.GetValue(_mpApiInstance)!;
+            return (string)_mpVersion.GetValue(_mpApiInstance)!;
           }
         }
 
