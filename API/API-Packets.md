@@ -53,7 +53,7 @@ Acceptable data types:
 * UnityEngine classes: Vector2, Vector3, Quaternion
 
 >[!note]
-Only public _properties_ will be serialised.
+Only public _properties_ (e.g. `public bool foo {get; set; }`) will be serialised.
 
 ### Limitations
 Packets based on `IPacket` can not contain complex data types (e.g. lists, dictionaries, etc.), nor can they contain custom classes or structs.
