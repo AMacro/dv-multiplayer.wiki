@@ -52,6 +52,9 @@ Acceptable data types:
 * Enums derived from primitives e.g. `enum MyEnum : byte`
 * UnityEngine classes: Vector2, Vector3, Quaternion
 
+>[!note]
+Only public _properties_ will be serialised.
+
 ### Limitations
 Packets based on `IPacket` can not contain complex data types (e.g. lists, dictionaries, etc.), nor can they contain custom classes or structs.
 
