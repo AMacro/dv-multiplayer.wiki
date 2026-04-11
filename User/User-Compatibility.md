@@ -16,10 +16,10 @@ The following table lists mods that are known to be compatible with the Multipla
 
 | Mod Name | Compatibility | Minimum Multiplayer Version | Minimum Mod Version | Notes |
 |----------|---------------|---------------------------|---------------------|-------|
-| Remote Dispatch | Host Only | 0.1.0.0+ | N/A | Recommend all clients connect to the host's remote dispatch |
-| Booklet Organiser | Host Only | 0.1.8.4+ | N/A | No effect if clients have this mod |
-| Passenger Jobs | Host + Players | 0.1.8.4+ | 5.2.0 |  |
-| Accurate Time Bonus | Host Only | 0.1.13+ | 1.1.0 |  |
+| Remote Dispatch | Host Only | 0.1.0.0 | N/A | Recommend all clients connect to the host's remote dispatch |
+| Booklet Organiser | Host Only | 0.1.8.4 | N/A | No effect if clients have this mod |
+| Passenger Jobs | Host + Players | 0.1.13 | 5.2.0 |  |
+| Accurate Time Bonus | Host Only | 0.1.13 | 1.1.0 |  |
 
 # Partially Compatible Mods
 
