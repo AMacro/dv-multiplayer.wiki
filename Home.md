@@ -10,7 +10,8 @@ For mod developers wanting to make their mod compatible with multiplayer or set 
 
 
 ## Current Features
-* Up to 10 players (one player hosting, and up to 9 others connecting)
+* Up to 20 players (one player hosting, and up to 19 others connecting)
+  Note: more than 10 players may result in lower frame rates.
   * Shared licences
   * Shared wallet
 * Train sync
