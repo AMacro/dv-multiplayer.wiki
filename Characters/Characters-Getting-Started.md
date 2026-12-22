@@ -1,5 +1,3 @@
-# Getting Started
-
 This page guides you through setting up Unity and creating your first character in a **Multiplayer Character SDK** project. This example builds a bare-bones avatar to demonstrate the minimum steps required.
 
 ---
