@@ -84,7 +84,7 @@ If they are embedded inside the model:
 6. Click **Choose Folder & Create Prefab** and save it in your `Character Prefabs` folder. A new prefab will be generated using your Character ID (e.g., `macka_simon.prefab`) and will open automatically.
 
 ### Manual Setup
-This section only applies if you left **Character Model** blank in **Section 5**. If your character was set up automatically, skip ahead to **Scaling Your Character**.
+This section only applies if you left **Character Model** blank in **Section 5**. If your character was set up automatically, skip ahead to [**Scaling Your Character**](#Scaling-Your-Character).
 
 1. Drag your character model from the **Project** window into the **Hierarchy**, placing it as a child beneath the root object (e.g., `macka_simon`).
 2. Select your model in the **Hierarchy**, click **Add Component** in the **Inspector**, and add an **Animator** component.
